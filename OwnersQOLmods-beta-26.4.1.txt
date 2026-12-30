@@ -1,7 +1,7 @@
-rmwRY+uW60s9hqk9eRBr8hB4RnY1yiyiOBj9e2tPuQADPuRiDcPnyo1+FyR/kb26gPDtxn+J/JEpKvS1OGmkAQ==
+clO4GRIHUZyeN+2JnGtZmajRCv5aRj30CpcYMfvE/Fr7TvJQ9SZ350wg0p0sin1lMUvrnfHQ5TAlIcQJzCVBDA==
 OwnersQOLmods
 26.4.1
 beta
-1.18.1
-4f810cae5518e3b2217ec2d2c3f26fdf33eb11fbefcc842576dc2f2c8f1f1dee
-Adds an owner-approved second client publisher with a separate signing key. Paper stays owner-only.
+1.20.0
+d5b8569633038e735a6383bff720e63c1f31d572c890671b4ec06b1166efc21a
+New dashboard with compact Nether fortress controls. Adds optional auto-disconnect below 4 hearts while auto-clicking and private Discord alerts for death, disconnects and gear breaks. Use /mcalerts in Discord once the bot is live. Includes the Auto Eat fix. Multiplayer fortress outlines need OwnerBuildSync 1.2.0.

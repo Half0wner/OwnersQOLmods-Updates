@@ -1,7 +1,7 @@
-tGuniLxBYNkzy1vBXo7voqSmZ3x3QdbAq0LEo5/VDoFTP2ZUkyma1LO8OLbqKSsQYGqwu7FxaY6RRPuJZzzVBw==
+4eFpne7/VN5v88s7tBhFemYYvoM9qOE5gqP+nACk/iiXIqtSmSzTe/mq4Kjb5PKbLHg5EXTauX/biOIU9aKqBQ==
 OwnerBuildSync
 26.4.1
 beta
-1.1.0
-4dc210382c1874591b57f45e5b96f400a576c05ba601fd66b464f8c691fa9547
-Optional signed plugin updates on startup with a backup for the server admin.
+1.2.0
+4331e125a72b8a775c52adbeed005f4ed6d2b247266ea3fa989e9ea8f2c77482
+Provides nearby Nether fortress and piece bounds to compatible clients. Permission ownerbuildsync.fortress is enabled by default. Keeps shared checklists and chest tracking.
