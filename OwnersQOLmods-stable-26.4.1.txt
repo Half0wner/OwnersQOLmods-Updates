@@ -1,7 +1,7 @@
-1Gr5G74Z7bSiNKaPjsWFGoyc5n63hOGijKTEz5wZYNdyyi3uCm8kLYYS7es0LaVnFeNw8Eqe8G+fTGf+671lAA==
+oVfM0RGSYXbEzPAK01Dg3AXwK3me3HITwaHZj4X5/PKh7eyHdyTjPQQeQ1mOQ7sEopXhER2NCLLkeV2zdrU6DA==
 OwnersQOLmods
 26.4.1
 stable
-1.18.0
-7fdd12a14facb19f83b61cf6e411b13d91ce9818e35dfc3c2cedaa466484047c
-Automatic updates, Stable and Beta channels, changelog and rollback in the K menu.
+1.18.1
+4f810cae5518e3b2217ec2d2c3f26fdf33eb11fbefcc842576dc2f2c8f1f1dee
+Adds an owner-approved second client publisher with a separate signing key. Paper stays owner-only.
