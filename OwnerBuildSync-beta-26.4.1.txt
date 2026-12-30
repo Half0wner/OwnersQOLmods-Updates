@@ -1,0 +1,7 @@
+tGuniLxBYNkzy1vBXo7voqSmZ3x3QdbAq0LEo5/VDoFTP2ZUkyma1LO8OLbqKSsQYGqwu7FxaY6RRPuJZzzVBw==
+OwnerBuildSync
+26.4.1
+beta
+1.1.0
+4dc210382c1874591b57f45e5b96f400a576c05ba601fd66b464f8c691fa9547
+Optional signed plugin updates on startup with a backup for the server admin.

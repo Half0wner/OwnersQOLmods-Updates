@@ -1,0 +1,7 @@
+hcPdlyrZNzAJLkHhW1OG0L34bm5U2yOLtBPyq+8YYuISa96QjXtG5FKtLOOrmtWbQBok9/HZJD8LgS8CE3rfCQ==
+OwnersQOLmods
+26.4.1
+beta
+1.18.0
+7fdd12a14facb19f83b61cf6e411b13d91ce9818e35dfc3c2cedaa466484047c
+Automatic updates, Stable and Beta channels, changelog and rollback in the K menu.

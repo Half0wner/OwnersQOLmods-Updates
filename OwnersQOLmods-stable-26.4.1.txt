@@ -1,0 +1,7 @@
+1Gr5G74Z7bSiNKaPjsWFGoyc5n63hOGijKTEz5wZYNdyyi3uCm8kLYYS7es0LaVnFeNw8Eqe8G+fTGf+671lAA==
+OwnersQOLmods
+26.4.1
+stable
+1.18.0
+7fdd12a14facb19f83b61cf6e411b13d91ce9818e35dfc3c2cedaa466484047c
+Automatic updates, Stable and Beta channels, changelog and rollback in the K menu.
