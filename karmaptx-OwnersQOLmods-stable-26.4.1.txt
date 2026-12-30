@@ -1,9 +1,9 @@
-JTyLLrEdzz2yYcMhT8gMJi4aBUOGYdEIaNTfzPWlSbSKgAvKV0yN5cNP0mQDOMUe07OT8lk5Y9Wyf5gRW4+dAw==
+IfGaUXC4BUA7roPlrFSlocDvwTBrDatNpIg7Qr8TZIEIfTWmHu3uV5IGZyem22FqmcN48ATjuddYHO7hXKLhCw==
 OwnersQOLmods/client-release/1
 karmaptx
 OwnersQOLmods
 26.4.1
 stable
-1.18.4
-97a0d0ca8678edd32ed7f866d7d327ef69fbfa4342a462e56e2c71738bac570f
-Fixed a bug with the auto-eat where you swap to food and eat in the same tick
+1.18.5
+8dbcdce508018b2eb67acea622a5760589a4e58326e031616bd200c496525883
+Fixed a bug where you don't eat in auto-eat
