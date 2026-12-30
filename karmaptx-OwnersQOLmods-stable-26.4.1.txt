@@ -1,9 +1,9 @@
-vqBpAM4oh4h4xNo50B85OKfbaGWwk1kqqH89DmV6Nt0F8Ih23tfIia5MyWh8NkOf80Qreihm8e7cuOoKzUhTAw==
+JTyLLrEdzz2yYcMhT8gMJi4aBUOGYdEIaNTfzPWlSbSKgAvKV0yN5cNP0mQDOMUe07OT8lk5Y9Wyf5gRW4+dAw==
 OwnersQOLmods/client-release/1
 karmaptx
 OwnersQOLmods
 26.4.1
 stable
-1.18.3
-c78dfc3c8a5e23f7824bff476c5bb6ad037e0c73a493759ab939d852ad3ded62
-Added raw cod to auto-eat and it now scans full inventory instead of just off-hand
+1.18.4
+97a0d0ca8678edd32ed7f866d7d327ef69fbfa4342a462e56e2c71738bac570f
+Fixed a bug with the auto-eat where you swap to food and eat in the same tick
