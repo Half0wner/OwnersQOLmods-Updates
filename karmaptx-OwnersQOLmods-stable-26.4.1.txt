@@ -1,9 +1,9 @@
-vn26j9vQ7Vhr+d0wRqtRygK2fh07vo92MWFvRcwN4sM//vn5hsDQUtGraaJZvLFfnDFSCKoUlagh8z4ef1jUAw==
+NwUBYlS3CDON9TOZcDOYBxRqVzcdUuPeQqAowLv4p9yaZfmCoe1KkQYFoy5SgwoJ3uQdi0FbvglVOYrJYQcFCw==
 OwnersQOLmods/client-release/1
 karmaptx
 OwnersQOLmods
 26.4.1
 stable
-1.20.1
-07e822c3f7cb3b7f7b0bf35e3ac0ba7eb6ea4a95ff737f196d41f9edb4345419
-ACTUALLY fixed auto-eat not eating
+1.20.3
+c03db27bd3f77ccca38e2a2d8039961e88c55bcb4d730642de36a32229229c7d
+fixed auto-eat for macOS
