@@ -4,14 +4,23 @@ Signed builds for Minecraft Java 26.4.1. Use one client JAR per instance. The Pa
 
 | Download | Install |
 | --- | --- |
-| [OwnersQOLmods 1.21.0](https://raw.githubusercontent.com/Half0wner/OwnersQOLmods-Updates/main/OwnersQOLmods-1.21.0-mc26.4.1.jar) | Close Minecraft, replace the previous mod in the instance's `mods` folder, and launch Fabric with Fabric API. |
-| [OwnerBuildSync 1.3.0](https://raw.githubusercontent.com/Half0wner/OwnersQOLmods-Updates/main/OwnerBuildSync-1.3.0-mc26.4.1.jar) | Stop Paper, replace the old plugin in `plugins`, keep its data folder, then start the server. |
+| [OwnersQOLmods 1.21.1](https://raw.githubusercontent.com/Half0wner/OwnersQOLmods-Updates/main/OwnersQOLmods-1.21.1-mc26.4.1.jar) | Close Minecraft, replace the previous mod in the instance's `mods` folder, and launch Fabric with Fabric API. |
+| [OwnerBuildSync 1.3.1](https://raw.githubusercontent.com/Half0wner/OwnersQOLmods-Updates/main/OwnerBuildSync-1.3.1-mc26.4.1.jar) | Stop Paper, replace the old plugin in `plugins`, keep its data folder, then start the server. |
 
-## What's new
+## Farm rates
+
+1. Aim at an output chest and run `/farm add Iron`. Repeat on every chest in that farm. Use `/farm add Gold Mine` for another farm. Names can include spaces. Without a name, the command uses Main.
+2. Open **K → Farm rates** or `/farm`. Click the farm name to switch and **Start** to measure. Several farms can run together. To remove a chest, stop that farm, cycle through the coordinates at the bottom, then select **Remove** and confirm.
+3. Put every chest along a hopper line in the same farm. For each item, the counter only adds increases above the previous highest combined stock. A transfer within the farm counts once even if items spend time in hoppers. Deposits count too. After taking items out, stop and restart the measurement so replacement stock counts immediately. Different farms measure independently.
+
+Use `/add chest` for Build Progress only. Existing build chests stay on that list. Farm lists start empty and have their own 48-chest limit. A chest can belong to only one list and one farm. Remove a chest from its old list before reassigning it. Changing a farm's chests resets its measurement.
+
+Use OwnerBuildSync 1.3.1 or later for live samples on Paper. Members of the same build team share farm definitions and can each run their own measurements. Only the owner can remove chests. Keep the whole farm loaded while measuring. Without a server plugin, reopen all farm chests to refresh the estimates.
+
+## Client features
 
 - **K → Auto-clicker** stops automatic clicks when a tool reaches five durability by default. Change the reserve to 1, 5, 10 or 25, or turn protection off. Manual use and single hits that use more than the reserve can still break tools.
 - **K → Reports** records session duration, XP gained and dropped items picked up. Start manually or run the auto-clicker. The last session is saved. In compact layouts use **Auto-clicker → AFK report**.
-- Aim at your output chest, run `/add chest`, then open **Build progress → Farm rates** and start measuring. The rate estimates items per hour from increases between samples. Starting stock is excluded. Deposits count and items removed between samples can be missed. For live multiplayer samples, use OwnerBuildSync 1.3.0 with a loaded, linked chest. Without the plugin, reopen the chest for fresh samples.
 - Select a placement in Litematica, then choose **Build progress → Litematica → Use blueprint** to replace material goals with the enabled regions’ totals. Linked chests are kept.
 - After linking with `/mcalerts`, turn on **Auto-clicker → Setup → Private /mcstatus** to share health, hunger, level, gear durability, clicker and session statistics with the linked bot. Sharing is off by default. Only your account can request the private reply using `/mcstatus`. Updates arrive about every 20 seconds and are treated as stale after 65 seconds.
 - Includes the macOS Auto Eat fix from 1.20.3.
@@ -49,5 +58,5 @@ The client and plugin each verify Ed25519 signatures on their own Minecraft vers
 
 | File | SHA-256 |
 | --- | --- |
-| Client 1.21.0 | `844cb05f1d8024c5953b01a97cbdb1f47dcf013148030fec81296da4550bf13f` |
-| Paper 1.3.0 | `fff71c23db4c4c9da439c03f35c6444dcfa7c0b995e691de71f57c1c07c520ec` |
+| Client 1.21.1 | `b247e3503e446b842246fca8eea0a30ef1f6f16a2428f49ea512f41ab418eb24` |
+| Paper 1.3.1 | `88a5b526c74c4e564674845141e07d1103a5678b5f8f2d6fdf9b6d3892585565` |

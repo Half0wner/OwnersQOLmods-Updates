@@ -1,7 +1,7 @@
-/7qxwSA8VnIGIYGTvCI22Hu1yKhkehg1bumpdN6VPEw/VvrwMGYgVLH+4eFRnQ6P9KqasQg9GC+ZFwV3uz/6CA==
+V+ZErPFVYTuRyfckMUbB0+7umRnn0EKlQTLogofvSL17aJvbySTvmN0QDCYap94ySYpTQFzbvWpq5Kxi+hhjCg==
 OwnersQOLmods
 26.4.1
 beta
-1.21.0
-844cb05f1d8024c5953b01a97cbdb1f47dcf013148030fec81296da4550bf13f
-Tool protection stops auto-clicking at a configurable durability reserve. Open Reports for AFK sessions and farm rates. Import a selected Litematica placement in Build progress. Enable private Discord /mcstatus in Auto-clicker Setup. Includes the 1.20.3 macOS Auto Eat fix.
+1.21.1
+b247e3503e446b842246fca8eea0a30ef1f6f16a2428f49ea512f41ab418eb24
+New Farm rates tile in K. Use /farm add Iron on each output chest, or use another name for a separate farm. Run farms together. Each item counts only above the previous combined peak to avoid hopper duplicates. Restart after emptying storage. Build Progress stays separate. Update OwnerBuildSync to 1.3.1 on Paper.

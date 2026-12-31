@@ -1,7 +1,7 @@
-5w1i3eaquxgPR8UYEFXdUe4Hvq7p2ddE+MSk0MkQVspGwYAZsPojSZSA2E65bGevervMl4Lgt7L15eig/9PyDQ==
+w7az3EqRQgj6mJ4WSi/Ho9i539XeOTVgCFmZ+puXih843fEsPcHlvWgexFW5WFusBL8knRNz/NREnAa4QgKkCQ==
 OwnerBuildSync
 26.4.1
 beta
-1.3.0
-fff71c23db4c4c9da439c03f35c6444dcfa7c0b995e691de71f57c1c07c520ec
-Adds live farm chest measurements for OwnersQOLmods 1.21.0. Team members can track all output items from a linked loaded chest, including items outside their blueprint.
+1.3.1
+88a5b526c74c4e564674845141e07d1103a5678b5f8f2d6fdf9b6d3892585565
+Supports separate named farms and combined snapshots for OwnersQOLmods 1.21.1. Existing Build Progress lists are preserved. Farm lists start empty and share team permissions.
