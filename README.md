@@ -1,18 +1,27 @@
 # OwnersQOLmods updates
 
-Signed builds for Minecraft Java 26.4.1. Use one client JAR per instance. The Paper plugin enables invite-only shared build checklists and multiplayer Nether fortress outlines.
+Signed builds for Minecraft Java 26.4.1. Use one client JAR per instance. The Paper plugin enables invite-only shared build checklists, multiplayer Nether fortress outlines and live farm rates.
 
 | Download | Install |
 | --- | --- |
-| [OwnersQOLmods 1.20.0](https://raw.githubusercontent.com/Half0wner/OwnersQOLmods-Updates/main/OwnersQOLmods-1.20.0-mc26.4.1.jar) | Close Minecraft, replace the previous mod in the instance's `mods` folder, and launch Fabric with Fabric API. |
-| [OwnerBuildSync 1.2.0](https://raw.githubusercontent.com/Half0wner/OwnersQOLmods-Updates/main/OwnerBuildSync-1.2.0-mc26.4.1.jar) | Stop Paper, replace the old plugin in `plugins`, keep its data folder, then start the server. |
+| [OwnersQOLmods 1.21.0](https://raw.githubusercontent.com/Half0wner/OwnersQOLmods-Updates/main/OwnersQOLmods-1.21.0-mc26.4.1.jar) | Close Minecraft, replace the previous mod in the instance's `mods` folder, and launch Fabric with Fabric API. |
+| [OwnerBuildSync 1.3.0](https://raw.githubusercontent.com/Half0wner/OwnersQOLmods-Updates/main/OwnerBuildSync-1.3.0-mc26.4.1.jar) | Stop Paper, replace the old plugin in `plugins`, keep its data folder, then start the server. |
 
 ## What's new
+
+- **K → Auto-clicker** stops automatic clicks when a tool reaches five durability by default. Change the reserve to 1, 5, 10 or 25, or turn protection off. Manual use and single hits that use more than the reserve can still break tools.
+- **K → Reports** records session duration, XP gained and dropped items picked up. Start manually or run the auto-clicker. The last session is saved. In compact layouts use **Auto-clicker → AFK report**.
+- Aim at your output chest, run `/add chest`, then open **Build progress → Farm rates** and start measuring. The rate estimates items per hour from increases between samples. Starting stock is excluded. Deposits count and items removed between samples can be missed. For live multiplayer samples, use OwnerBuildSync 1.3.0 with a loaded, linked chest. Without the plugin, reopen the chest for fresh samples.
+- Select a placement in Litematica, then choose **Build progress → Litematica → Use blueprint** to replace material goals with the enabled regions’ totals. Linked chests are kept.
+- After linking with `/mcalerts`, turn on **Auto-clicker → Setup → Private /mcstatus** to share health, hunger, level, gear durability, clicker and session statistics with the linked bot. Sharing is off by default. Only your account can request the private reply using `/mcstatus`. Updates arrive about every 20 seconds and are treated as stale after 65 seconds.
+- Includes the macOS Auto Eat fix from 1.20.3.
+
+## Fortress and Discord setup
 
 - Open **K** for the redesigned dashboard. Choose **Outer**, **Pieces** or **Both** on the compact fortress bar. Use `/fortress off` to hide the outlines. On Paper, access is controlled by `ownerbuildsync.fortress` and enabled by default.
 - In **K → Auto-clicker**, enable auto-disconnect to leave when health drops below four hearts while the clicker runs. This uses base health and cannot prevent lethal hits.
 - Discord DMs are optional and work independently of the clicker. They require a bot with the compatible alert service. When available, run `/mcalerts` in Discord, copy your private five-minute code, then choose **K → Auto-clicker → Link Discord → Paste code** and confirm the server. Use **Setup** for a test DM. Use `/mcalerts action:unlink` in Discord to revoke the link.
-- While alerts are enabled the client sends the linked service a death, low-health disconnect or equipment break event. Break alerts include the slot and item type. Protect your private link in `config/ownersqol-safety` when sharing an instance.
+- While alerts are enabled the client sends the linked service a death, low-health disconnect, tool protection or equipment break event. Break alerts include the slot and item type. Protect your private link in `config/ownersqol-safety` when sharing an instance.
 
 ## Client
 
@@ -40,5 +49,5 @@ The client and plugin each verify Ed25519 signatures on their own Minecraft vers
 
 | File | SHA-256 |
 | --- | --- |
-| Client 1.20.0 | `d5b8569633038e735a6383bff720e63c1f31d572c890671b4ec06b1166efc21a` |
-| Paper 1.2.0 | `4331e125a72b8a775c52adbeed005f4ed6d2b247266ea3fa989e9ea8f2c77482` |
+| Client 1.21.0 | `844cb05f1d8024c5953b01a97cbdb1f47dcf013148030fec81296da4550bf13f` |
+| Paper 1.3.0 | `fff71c23db4c4c9da439c03f35c6444dcfa7c0b995e691de71f57c1c07c520ec` |

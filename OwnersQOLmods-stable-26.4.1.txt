@@ -1,7 +1,7 @@
-Er6Y/qX6jZA3slfbBgQlyx85Ybt/h7+KexgzFi+enJTgUmEKhBRA40BzSPgFx1DBaX65MG5/sgP7LQnnC9gIAw==
+n0I7A9OZ5pjZ207NiCgz1aiLOXGQYE5iufPBz3N0xVBd7q+umsRFuv2Kqvuwxe3afVWpWKlYo8M8fvqhepfxAg==
 OwnersQOLmods
 26.4.1
 stable
-1.20.0
-d5b8569633038e735a6383bff720e63c1f31d572c890671b4ec06b1166efc21a
-New dashboard with compact Nether fortress controls. Adds optional auto-disconnect below 4 hearts while auto-clicking and private Discord alerts for death, disconnects and gear breaks. Use /mcalerts in Discord once the bot is live. Includes the Auto Eat fix. Multiplayer fortress outlines need OwnerBuildSync 1.2.0.
+1.21.0
+844cb05f1d8024c5953b01a97cbdb1f47dcf013148030fec81296da4550bf13f
+Tool protection stops auto-clicking at a configurable durability reserve. Open Reports for AFK sessions and farm rates. Import a selected Litematica placement in Build progress. Enable private Discord /mcstatus in Auto-clicker Setup. Includes the 1.20.3 macOS Auto Eat fix.
