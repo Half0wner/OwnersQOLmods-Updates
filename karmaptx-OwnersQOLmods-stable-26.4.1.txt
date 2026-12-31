@@ -1,9 +1,9 @@
-IfGaUXC4BUA7roPlrFSlocDvwTBrDatNpIg7Qr8TZIEIfTWmHu3uV5IGZyem22FqmcN48ATjuddYHO7hXKLhCw==
+vn26j9vQ7Vhr+d0wRqtRygK2fh07vo92MWFvRcwN4sM//vn5hsDQUtGraaJZvLFfnDFSCKoUlagh8z4ef1jUAw==
 OwnersQOLmods/client-release/1
 karmaptx
 OwnersQOLmods
 26.4.1
 stable
-1.18.5
-8dbcdce508018b2eb67acea622a5760589a4e58326e031616bd200c496525883
-Fixed a bug where you don't eat in auto-eat
+1.20.1
+07e822c3f7cb3b7f7b0bf35e3ac0ba7eb6ea4a95ff737f196d41f9edb4345419
+ACTUALLY fixed auto-eat not eating
