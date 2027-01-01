@@ -1,9 +1,9 @@
-NwUBYlS3CDON9TOZcDOYBxRqVzcdUuPeQqAowLv4p9yaZfmCoe1KkQYFoy5SgwoJ3uQdi0FbvglVOYrJYQcFCw==
+8anu7C0awbqy8xclmS97569a8qih1Wuv7iYr92ZIfIMjS6cz3mJrhGhovZt11KshWc3678fIsCeOeF/P1e63AQ==
 OwnersQOLmods/client-release/1
 karmaptx
 OwnersQOLmods
 26.4.1
 stable
-1.20.3
-c03db27bd3f77ccca38e2a2d8039961e88c55bcb4d730642de36a32229229c7d
-fixed auto-eat for macOS
+1.21.2
+78b292d1c8eab36592273d1be63a0f0e3ff2810db0c654ce81fbb4c427fe2c2c
+removed snow block being default for auto-crafter and added an autofill to the auto-crafter search
